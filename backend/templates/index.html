@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CocinIA</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="card">
+    <h1>Generador de Recetas con IA</h1>
+    <form id="formulario">
+      <label>Ingredientes:</label><br>
+      <input type="checkbox" name="ingredientes" value="arroz"> Arroz<br>
+      <input type="checkbox" name="ingredientes" value="tomate"> Tomate<br>
+      <input type="checkbox" name="ingredientes" value="huevo"> Huevo<br>
+      <input type="checkbox" name="ingredientes" value="cebolla"> Cebolla<br>
+      <input type="checkbox" name="ingredientes" value="ajo"> Ajo<br>
+      <input type="checkbox" name="ingredientes" value="pollo"> Pollo<br>
+      <input type="checkbox" name="ingredientes" value="pimiento"> Pimiento<br>
+      <input type="checkbox" name="ingredientes" value="zanahoria"> Zanahoria<br>
+      <input type="checkbox" name="ingredientes" value="espinacas"> Espinacas<br>
+      <input type="checkbox" name="ingredientes" value="queso"> Queso<br><br>
+
+      <label for="preferencias">Preferencias:</label>
+      <select id="preferencias">
+        <option value="vegetariana">Vegetariana</option>
+        <option value="sin gluten">Sin gluten</option>
+        <option value="rápida">Rápida</option>
+      </select><br><br>
+
+      <button type="button" onclick="generarReceta()">Generar receta</button>
+    </form>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
